@@ -1,1 +1,8 @@
 <h1>Posts</h1>
+<%= link_to "create post", new_post_path  %>
+
+<ul>
+  <% @posts.each do |post| %>
+    <li>@post.title by @post.user</li>
+  <% end %>
+</ul>

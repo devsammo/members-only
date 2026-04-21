@@ -28,6 +28,7 @@
     </content>
     <orderEntry type="jdk" jdkName="Remote: ruby-3.2.3-p157" jdkType="RUBY_SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" scope="PROVIDED" name="bundler (v2.6.9, Remote: ruby-3.2.3-p157) [gem]" level="application" />
     <orderEntry type="library" scope="PROVIDED" name="net-pop (v0.1.2, Remote: ruby-3.2.3-p157) [gem]" level="application" />
   </component>
   <component name="RModuleSettingsStorage">
