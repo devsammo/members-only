@@ -1,5 +1,5 @@
 class PostsController < ApplicationController
-  before_action :user_signed_in?, only: [:new, :create]
+  before_action :authenticate_user!, only: [:new, :create]
 
   def index
     @posts = Post.all
@@ -14,7 +14,7 @@ class PostsController < ApplicationController
     @post.user = current_user
 
     if @post.save
-      redirect_to @post
+      redirect_to root_path
     else
       render :new
     end
