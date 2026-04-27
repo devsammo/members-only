@@ -8,3 +8,68 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+body {
+    font-family: Courier, monospace;
+    background-color: rgb(38, 16, 41);
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 2.4rem;
+    margin: 2vh 0 1vh 0;
+}
+
+input[type=submit] {
+    margin: 0 25%;
+}
+
+nav {
+    min-width: 100%;
+    margin: 1vh;
+}
+
+ul {
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 2%;
+}
+
+a {
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 1.3rem;
+}
+
+.posts {
+    min-width: 50%;
+    border: 1px solid rgb(239, 173, 248);
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+}
+
+.post {
+    display: flex;
+    background-color: rgb(87, 37, 94);
+    color: rgb(242, 246, 250);
+    padding: 0 10%;
+}
+
+.new-post-form {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(239, 173, 248);
+    border-radius: 4px;
+    margin-top: 2%;
+    padding: 12px;
+    gap: 8px;
+}
+
+.form-field {
+    font-size: 1.2rem;
+}

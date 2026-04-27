@@ -1,10 +1,18 @@
 <h1>Create Post</h1>
-<%= link_to "home", root_path %>
+
+<nav class="nav-links">
+  <ul>
+    <li><%= link_to "Home", root_path %></li>
+  </ul>
+</nav>
+
 
 <%= form_with model: @post do |f| %>
-  <div>
-    <%= f.label "enter post title: " %>
-    <%= f.text_field :title %>
-    <%= f.submit "create post" %>
+  <div class="new-post-form">
+    <div class="form-field">
+      <%= f.label "enter post: " %>
+      <%= f.text_field :title %>
+    </div>
+    <%= f.submit "Create Post" %>
   </div>
 <% end %>
